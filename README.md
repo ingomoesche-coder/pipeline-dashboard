@@ -12,8 +12,9 @@ Fehlende Daten werden nie ergänzt, sondern gelb als „No date“ markiert. Far
 
 ## Starten
 
+- **Online:** https://ingomoesche-coder.github.io/pipeline-dashboard/ (lädt die Beispieldaten; über „Neue CSV hochladen“ lassen sich eigene Daten anzeigen, sie bleiben im Browser und werden nicht hochgeladen)
 - **Mac:** `Dashboard starten.command` doppelklicken. Das Dashboard öffnet sich im Browser und lädt `Beispiel-Pipeline.csv` aus diesem Ordner.
-- **Ohne Startdatei:** `Pipeline-Dashboard.html` im Browser öffnen und die CSV über „Neue CSV hochladen“ auswählen.
+- **Ohne Startdatei:** `index.html` im Browser öffnen und die CSV über „Neue CSV hochladen“ auswählen.
 
 ## CSV-Format
 

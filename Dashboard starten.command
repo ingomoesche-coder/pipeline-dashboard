@@ -3,5 +3,5 @@
 # Fenster offen lassen, solange das Dashboard genutzt wird. Beenden: Fenster schließen.
 cd "$(dirname "$0")"
 PORT=8642
-( sleep 1; open "http://localhost:$PORT/Pipeline-Dashboard.html" ) &
+( sleep 1; open "http://localhost:$PORT/index.html" ) &
 exec /usr/bin/python3 -m http.server $PORT --bind 127.0.0.1
