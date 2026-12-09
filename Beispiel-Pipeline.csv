@@ -1,0 +1,13 @@
+Account,Contact,Stage,Amount,Probability,CloseDate,LastContact,NextStep
+Bergmann Logistik GmbH,Sabine Krüger,Proposal,48500,50,2027-01-29,2026-12-03,"Angebot nachfassen, Rückfragen zur Lizenzstaffel klären"
+Nordwind Energie AG,Thomas Albrecht,Discovery,22000,10,,2026-11-12,Termin für Bedarfsanalyse vereinbaren
+Hofmann & Söhne KG,Petra Hofmann,Closed Won,31200,100,2026-11-28,2026-11-28,Kickoff mit Onboarding-Team planen
+Alpina Medizintechnik GmbH,Dr. Markus Feld,Negotiation,96000,75,2026-12-19,2026-12-08,Vertragsentwurf an Einkauf senden
+Stadtwerke Lindenau,Jürgen Weiß,Demo,15750,25,2027-02-15,2026-11-05,Demo-Termin bestätigen
+Kessler Maschinenbau GmbH,Anja Kessler,Closed Lost,54000,0,2026-11-20,2026-11-18,"Verlustgrund dokumentieren (Preis, Wettbewerber)"
+Brightline Software Ltd.,James O'Connor,Proposal,37800,40,2027-01-15,,Status beim Champion erfragen
+Rheinkraft Chemie AG,Claudia Neumann,Discovery,68000,15,,2026-12-01,Stakeholder-Map erstellen
+Fischer Retail Group,Oliver Fischer,Negotiation,120000,60,2026-12-31,2026-11-10,Rabattfreigabe intern einholen
+Elbtal Bau GmbH,Markus Lehmann,Demo,19900,30,2027-01-22,2026-12-05,Testzugang einrichten
+Sonnenhof Hotels,Laura Brandt,Proposal,27500,45,2026-12-18,2026-10-29,Angebot nachfassen – seit Wochen keine Reaktion
+Vektor IT Services GmbH,Daniel Schulz,Discovery,12400,10,2027-03-31,2026-12-08,Follow-up-Mail zum Erstgespräch senden
